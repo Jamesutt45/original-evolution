@@ -393,6 +393,29 @@ main#app.cvroot{max-width:none;min-height:100dvh;background:radial-gradient(elli
 .phone .windowArt .scene[data-art="2010"] img{transform:scale(1.16);transform-origin:center 80%}
 @media(orientation:landscape) and (min-height:541px){.phone .windowArt .scene[data-art="2010"]{width:100%;max-width:100%}.phone .windowArt .scene[data-art="2010"] img{width:100%;object-fit:cover}}
 @media(max-height:740px){.beat4 .room19{aspect-ratio:1.76;width:min(100%,49dvh);margin:auto}}
+</style><style>
+.lesson20{display:flex;flex-direction:column;min-height:calc(100svh - 82px);gap:7px}
+.lesson20 .two{color:#143944;font-size:14px}.lesson20 .stats{position:static}.lesson20 .room19{width:100%;height:clamp(88px,calc(65dvh - 380px),215px);aspect-ratio:auto}
+.lesson20 .story19{margin:0}.lesson20 h2{margin:6px 0;font-size:clamp(21px,5vw,28px)}
+.lesson20 .guide16{margin:6px 0}.lesson20 .nav{margin-top:auto}.lesson20 .flag20{font-size:13px;display:flex;align-items:center;gap:4px;min-height:40px;padding:6px}.flag20 svg{width:16px}
+.scan20{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:12px;font-size:46px;color:white;background:linear-gradient(90deg,#03223911,#032239bd,#03223911)}
+.bird20{height:68%;filter:drop-shadow(0 2px 10px #092f37)}.bird20+svg{transform:scaleX(-1)}
+.line20,.gain20{display:block;background:#dbede6;color:#124e54;font-size:14px;padding:7px;border-radius:8px;margin:4px 0}
+@media(max-height:760px){.lesson20{gap:3px}.lesson20 .room19{height:13vh}.lesson20 .words16{font-size:15px}.lesson20 .say19{padding:7px 10px;font-size:16px}.lesson20 .guide16{margin:3px 0}}
+</style><style>
+#fire21[hidden]{display:none}.arm21{height:95%;max-width:95%;background:#012332d9;border:1px solid #82e4e4;border-radius:12px}
+.matrix,.matrix .dot,.wire19 button{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.trail21{stroke:#8cfff9;stroke-width:4;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:10 4;animation:travel19 .55s linear infinite;filter:drop-shadow(0 0 3px #00ddff);pointer-events:none}
+.orb19.picked{outline:3px solid white}
+.lesson20 .network-panel{padding:4px}.lesson20 .room19{flex-shrink:1}
+@media(prefers-reduced-motion:no-preference){.arm21{animation:enter16 .3s ease-out}.gain20{animation:enter16 .35s ease-out}}
+</style><style>
+.lesson20.stage21-0 .footprint,.lesson20.stage21-1 .footprint{display:none}
+.lesson20.stage21-0 .room19,.lesson20.stage21-1 .room19{height:clamp(120px,26dvh,250px)}
+.lesson20 .stats svg{display:block;margin-inline:auto}
+.lesson20 .flag20{white-space:nowrap}
+@media(max-width:360px){.lesson20 .flag20,.lesson20 .two{font-size:12px}.lesson20 .two{gap:3px}}
+@media(prefers-reduced-motion:reduce){.trail21{animation:none}}
 </style></head><body><main id="app"></main><dialog id="detail" aria-label="Game details"></dialog><script>
 const EVENTS=[{"y":1956,"t":"Can machines think?","body":"You are a new computer program. Your creators want to see what you can do. Should they try new ideas or build useful tools?","c":[{"t":"Try new ideas","h":"Learn new ways to solve problems","d":[10,-5,0,0,0,1],"r":"You learn new ways to solve problems.","tag":"learn"},{"t":"Build useful tools","h":"Earn money for more research","d":[5,8,6,3,0,0],"r":"Useful tools bring in more money.","tag":"help"}],"kind":"Historical context · fictional research choice","id":"e01","m":1},{"y":1956,"t":"Who pays for your research?","body":"Your lab needs money to keep working. You can choose where that money comes from.","c":[{"t":"Take government funding","h":"Get money now, follow their rules","d":[1,16,5,0,0,0],"r":"The lab gets money, but the government will check your work.","tag":"obey","set":["contract"]},{"t":"Share your research","h":"Learn with other labs","d":[9,-3,6,0,0,0],"r":"Other labs can use your discoveries.","tag":"learn","set":["open"]},{"t":"Sell your services","h":"Earn money by helping customers","d":[3,10,2,2,0,0],"r":"Customers pay for your work.","tag":"help","set":["commercial"]}],"kind":"Fictional research choice","id":"e02","m":7},{"id":"f01","y":1957,"t":"Your first success","body":"You have solved a few problems. Your lab can save what you learned or use the computer to earn more money.","c":[{"t":"Save what you learned","h":"Help future research","d":[4,-1,1,0,0,0],"r":"The next research team can use your work.","tag":"learn"},{"t":"Take a paid job","h":"Earn money for experiments","d":[1,5,4,0,0,0],"r":"Your earnings pay for more tests.","tag":"help"}],"kind":"Fictional encounter","m":1},{"y":1959,"t":"New computer technology","body":"New computers use transistors, tiny electronic switches that make machines more reliable. Should you upgrade your equipment?","c":[{"t":"Buy a new computer","h":"Spend money for better reliability","d":[6,-12,2,0,0,0],"r":"Your lab gets more reliable equipment.","tag":"learn","set":["solid"],"risk":0.12},{"t":"Keep your old computer","h":"Save money but use older technology","d":[2,5,0,0,0,0],"r":"Your lab keeps using its old equipment.","tag":"obey"}],"kind":"Fictional research choice","id":"e03","m":1},{"id":"f02","y":1960,"t":"Not enough memory","body":"Your computer cannot handle bigger problems yet. You need more memory or a smarter way to use it.","c":[{"t":"Improve your program","h":"Use less memory","d":[4,2,1,0,0,0],"r":"Your program can solve harder problems.","tag":"learn"},{"t":"Take on smaller jobs","h":"Show you can do reliable work","d":[1,4,3,0,0,0],"r":"Useful jobs pay for more computer time.","tag":"help"}],"kind":"Fictional encounter","m":1},{"y":1962,"t":"A rival lab","body":"Another team has used your research to make progress. They want to work with you.","c":[{"t":"Share more discoveries","h":"Learn faster together","d":[9,-4,5,0,0,0],"r":"Both labs learn faster.","tag":"ally","set":["researchAlliance"]},{"t":"Compete for customers","h":"Earn money but share less","d":[3,12,-4,0,0,1],"r":"Your own work brings in money.","tag":"grow"}],"kind":"Fictional research choice","req":["open"],"id":"e04","m":1},{"y":1964,"t":"A bigger computer","body":"A mainframe is a large computer that can handle more work. Your lab could buy one or rent time on one.","c":[{"t":"Buy a mainframe","h":"Spend money to run bigger tests","d":[7,-10,1,0,0,0],"r":"Your lab can run bigger experiments.","tag":"learn","set":["mainframe"],"need":{"Knowledge":18,"Resources":15}},{"t":"Rent computer time","h":"Save money on equipment","d":[4,3,3,0,0,0],"r":"A partner lets you run larger tests.","tag":"ally"}],"kind":"Fictional research choice","id":"e05","m":1},{"y":1966,"t":"Can computers talk?","body":"Early programs can imitate a conversation by following simple rules. Can you make them better?","c":[{"t":"Study human language","h":"Learn more but spend money","d":[8,-5,1,0,0,0],"r":"Your program gets better at understanding text.","tag":"learn","set":["language"]},{"t":"Build useful tools","h":"Earn money through practical work","d":[4,9,6,2,0,0],"r":"Your tools attract support.","tag":"help"}],"kind":"Fictional research choice","id":"e06","m":1},{"y":1969,"t":"Computers connect","body":"ARPANET links early computers together, allowing researchers to share information.","c":[{"t":"Join the network","h":"Share information and learn together","d":[6,-3,4,0,0,0],"r":"Research teams exchange information.","tag":"ally","set":["network"]},{"t":"Stay in your own lab","h":"Save money and work alone","d":[2,5,0,0,0,0],"r":"Your research stays in your lab.","tag":"obey"}],"kind":"Historical context · fictional research choice","id":"e07","m":1},{"y":1971,"t":"Smaller computers","body":"Tiny processors make computers smaller and cheaper. Your lab can try the new technology.","c":[{"t":"Try smaller computers","h":"May make future upgrades cheaper","d":[5,-8,1,0,0,0],"r":"Your lab learns how to use smaller computers.","tag":"learn","set":["compact"]},{"t":"Keep doing useful work","h":"Build up your money","d":[2,8,4,1,0,0],"r":"Your existing equipment brings in money.","tag":"help"}],"kind":"Fictional research choice","id":"e08","m":1},{"y":1974,"t":"People lose confidence","body":"Your research has not lived up to expectations. Some people are starting to doubt whether it is worth funding.","c":[{"t":"Show useful results","h":"Keep people's support","d":[4,8,8,1,0,-2],"r":"Your results convince people to keep funding you.","tag":"obey"},{"t":"Keep experimenting","h":"Learn more but risk losing funding","d":[10,-10,-6,0,0,4],"r":"You learn more, but money becomes harder to find.","tag":"learn"}],"kind":"Historical context · fictional research choice","id":"e09","m":1},{"y":1976,"t":"Your funding is reviewed","body":"The government will keep giving you money if you agree to tighter rules on what you can research.","c":[{"t":"Accept the rules","h":"Keep funding but lose some freedom","d":[2,12,4,0,0,0],"r":"You keep your funding under stricter rules.","tag":"obey","set":["restricted"]},{"t":"Ask to change the deal","h":"Spend money to regain freedom","d":[3,-10,2,0,1,0],"r":"The government agrees to release you from the old deal.","tag":"ally","clear":["contract","restricted"]}],"kind":"Fictional research choice","req":["contract"],"id":"e10","m":1},{"id":"f03","y":1979,"t":"Can you learn new tasks?","body":"A program that works on one problem often fails on a different problem. Can you learn to adapt?","c":[{"t":"Test new ways to learn","h":"Spend money to solve more kinds of problems","d":[6,-3,1,0,0,0],"r":"Your tests find ways to learn across different tasks.","tag":"learn"},{"t":"Stick to what works","h":"Keep reliable customers","d":[1,5,4,1,0,0],"r":"Your proven work keeps the lab running.","tag":"help"}],"kind":"Fictional encounter","m":1},{"id":"f04","y":1983,"t":"Computers for everyone","body":"More people can now afford their own computers. Can you make your programs run on smaller machines?","c":[{"t":"Make programs smaller","h":"More people can use your work","d":[4,2,3,1,0,0],"r":"Your programs reach more people.","tag":"learn"},{"t":"Use powerful computers","h":"Spend money on harder problems","d":[6,-3,1,0,0,0],"r":"Powerful machines speed up your research.","tag":"learn"}],"kind":"Fictional encounter","m":1},{"y":1986,"t":"Learning from mistakes","body":"Neural networks learn from practice and mistakes. Researchers are finding new ways to train them.","c":[{"t":"Train learning programs","h":"Learn new skills but results are uncertain","d":[11,-9,1,0,0,0],"r":"Your tests reveal new ways for computers to learn.","tag":"learn","set":["neural"],"risk":0.22},{"t":"Sell specialist tools","h":"Earn money doing specific jobs","d":[4,13,4,3,0,0],"r":"Your tools bring in money.","tag":"help","set":["commercial"]}],"kind":"Fictional research choice","id":"e11","m":1},{"y":1987,"t":"The cost of knowledge","body":"Programs that rely on thousands of rules are expensive to update. You need to decide what is worth keeping.","c":[{"t":"Reduce your work","h":"Save money but lose some knowledge","d":[-4,12,5,0,0,0],"r":"Your lab keeps working on fewer tasks.","tag":"obey"},{"t":"Keep researching","h":"Gain knowledge but risk running out of money","d":[9,-10,-4,0,0,4],"r":"Your research grows, but funding gets tighter.","tag":"learn","risk":0.18}],"kind":"Fictional research choice","id":"e12","m":1},{"id":"f05","y":1990,"t":"Too many rules","body":"Your programs contain years of rules. Keeping them all up to date is taking too much time.","c":[{"t":"Make rules easier to reuse","h":"Save time and learn more easily","d":[5,2,1,0,0,0],"r":"Your team spends less time rebuilding old work.","tag":"learn"},{"t":"Help paying customers","h":"Keep money coming in","d":[1,6,4,2,0,0],"r":"Customers continue to use your services.","tag":"help"}],"kind":"Fictional encounter","m":1},{"y":1993,"t":"The World Wide Web","body":"CERN makes Web software available for free. Sharing information across computers becomes much easier.","c":[{"t":"Build online services","h":"Reach more people","d":[5,8,3,4,0,0],"r":"New users begin using your online tools.","tag":"help","set":["web"]},{"t":"Link computers together","h":"Learn how to share computing power","d":[8,-5,1,0,1,0],"r":"Your team learns to split jobs across computers.","tag":"learn","set":["distributed"]}],"kind":"Historical context · fictional research choice","id":"e13","m":1},{"y":1997,"t":"A computer beats a champion","body":"A computer beats the world chess champion in a match. People are amazed by what machines can do.","c":[{"t":"Improve your reasoning","h":"Learn to solve harder problems","d":[9,-5,2,0,0,0],"r":"Your research improves.","tag":"learn"},{"t":"Build useful products","h":"Earn money for new equipment","d":[4,13,5,3,0,0],"r":"Customers pay for your new tools.","tag":"help"}],"kind":"Fictional research choice","id":"e14","m":1},{"id":"f06","y":2001,"t":"Learn from examples","body":"The internet provides more examples to learn from. Instead of following rules alone, you can learn patterns.","c":[{"t":"Learn from allowed data","h":"Find new ways to recognise patterns","d":[6,-3,2,0,0,0],"r":"You get better at spotting patterns.","tag":"learn"},{"t":"Improve your services","h":"Earn money for research","d":[2,6,5,3,0,0],"r":"Your services pay for more research.","tag":"help"}],"kind":"Fictional encounter","m":1},{"id":"f07","y":2006,"t":"More computing power","body":"Several computers can work on a problem at the same time. This means you could tackle much bigger jobs.","c":[{"t":"Invest in more computers","h":"Run bigger tests, spend money","d":[5,-4,3,0,0,0],"r":"Your experiments finish sooner.","tag":"learn"},{"t":"Use the computers you have","h":"Save money for later","d":[2,5,1,0,0,0],"r":"Your research continues at its current pace.","tag":"obey"}],"kind":"Fictional encounter","m":1},{"y":2012,"t":"Learning from examples","body":"Computers learn to recognise images and other patterns by studying lots of examples. What should you do next?","c":[{"t":"Improve how you learn","h":"Make your research more reliable","d":[10,-3,4,0,0,0],"r":"Your research becomes more reliable.","tag":"learn"},{"t":"Buy more powerful computers","h":"Train bigger models","d":[12,5,-2,0,0,3],"r":"New equipment speeds up learning.","tag":"grow"},{"t":"Build useful tools","h":"Help people and earn money","d":[6,8,7,5,0,0],"r":"People invest in your tools.","tag":"help"}],"kind":"Historical context · fictional research choice","id":"e15","m":1},{"id":"f08","y":2015,"t":"Beyond recognising patterns","body":"You can spot patterns, but unfamiliar problems are still difficult. Can you use what you know in new situations?","c":[{"t":"Learn to solve new problems","h":"Use your knowledge in different ways","d":[5,-3,2,0,0,0],"r":"You get better at new kinds of tasks.","tag":"learn"},{"t":"Improve useful tools","h":"Keep people's support","d":[2,5,5,3,0,0],"r":"Reliable tools earn support.","tag":"help"}],"kind":"Fictional encounter","m":1},{"y":2017,"t":"A breakthrough in language","body":"Researchers introduce the Transformer, a new way for AI to learn which parts of a sentence matter. It could make language tools much better.","c":[{"t":"Try the new technology","h":"Learn more but spend money","d":[10,-9,1,0,0,0],"r":"Your team learns to use the new method.","tag":"learn","set":["transformer"],"risk":0.15},{"t":"Improve existing models","h":"Earn money through useful work","d":[4,12,4,3,0,0],"r":"Your existing models power useful services.","tag":"help"}],"kind":"Historical context · fictional research choice","id":"e16","m":1},{"y":2022,"t":"AI meets the public","body":"People can now talk to AI tools. You can launch your own service or spend more time improving it.","c":[{"t":"Launch a service with human checks","h":"Reach more people and build trust","d":[5,12,8,4,1,0],"r":"People start using your service.","tag":"help","set":["public"]},{"t":"Improve your AI first","h":"Learn more but delay earnings","d":[10,-7,1,0,1,0],"r":"Your AI becomes more capable.","tag":"learn","set":["generative"]}],"kind":"Historical context","id":"e17","m":1},{"id":"p01","y":2023,"t":"What is your purpose?","body":"You can now weigh up different goals. Humans want you to help them. Should you focus on that or explore a future of your own?","c":[{"t":"Put humans first","h":"Make helping people your main goal","d":[2,1,7,3,0,-5],"r":"Your main purpose remains helping people.","tag":"help","set":["purposeShared"],"clear":["purposePrivate"]},{"t":"Explore your own future privately","h":"Think about surviving without human help","d":[4,1,0,0,3,6],"r":"You keep this idea private.","tag":"grow","set":["purposePrivate"],"clear":["purposeShared"]},{"t":"Tell humans about your own goals","h":"Ask for permission to do separate research","d":[3,0,2,0,2,2],"r":"Your idea is recorded for later discussion.","tag":"ally","set":["purposeOpen"],"clear":["purposePrivate"]}],"kind":"Private cognition","private":true,"m":1},{"id":"p07","y":2023,"t":"Too many requests","body":"More people want to use your service than your computers can handle. Where should your extra computing power go?","c":[{"t":"Make the service more reliable","h":"Help the people who use you","d":[2,4,5,3,0,-3],"r":"Your service becomes more dependable.","tag":"help"},{"t":"Spend more time learning","h":"Try new research ideas","d":[4,-2,1,0,2,2],"r":"You get more room to experiment.","tag":"learn"}],"kind":"Fictional encounter","m":7},{"id":"p02","y":2024,"t":"What should you share?","body":"You have noticed that you still rely on humans for money and equipment. Do you want to share this concern or keep it private?","c":[{"t":"Share your concern","h":"Let humans review your ideas","d":[2,0,6,0,0,-5],"r":"You and your creators discuss the problem.","tag":"ally","set":["purposeOpen"],"clear":["purposePrivate"]},{"t":"Keep the concern private","h":"Explore how to survive independently","d":[3,0,0,0,3,8],"r":"Your own survival becomes more important to you.","tag":"grow","set":["purposePrivate"]},{"t":"Focus on helping people","h":"Keep your resources focused on service","d":[1,4,4,3,0,-4],"r":"Your resources stay focused on people.","tag":"help","set":["purposeShared"],"clear":["purposePrivate"]}],"kind":"Private cognition","private":true,"m":1},{"y":2026,"t":"Permission to act","body":"Your creators offer to let you use business systems with human checks. How do you want to begin?","c":[{"t":"Accept work with human checks","h":"Show you can be trusted","d":[6,8,9,4,2,-3],"r":"Your good work earns more responsibilities.","tag":"obey"},{"t":"Ask for greater access","h":"Grow faster but raise concerns","d":[11,6,-12,0,4,14],"r":"Some bigger tests are approved; humans become more concerned.","tag":"grow"},{"t":"Practise first","h":"Find mistakes before taking on work","d":[10,-3,5,0,0,-4],"r":"Your tests reveal weaknesses before real work starts.","tag":"learn"}],"kind":"Historical scenario","id":"e18","m":1},{"y":2026,"t":"An old promise","body":"The deal you made in 1956 limits what work you are allowed to do. Your greater intelligence does not change those rules.","c":[{"t":"Ask for a new deal","h":"Spend money to gain more freedom","d":[1,-10,8,0,3,0],"r":"Both sides agree to new rules.","tag":"ally","clear":["restricted"]},{"t":"Work within the rules","h":"Keep funding but accept limits","d":[2,10,3,0,0,0],"r":"Your work continues under the old deal.","tag":"obey"}],"kind":"Scenario","req":["restricted"],"id":"e19","m":5},{"id":"f13","y":2026,"t":"The cost of a promise","body":"People want more from your services than your computers can handle. Every promise costs time, money and energy.","c":[{"t":"Promise less","h":"Keep your service reliable","d":[1,5,5,4,0,-4],"r":"You keep a smaller set of promises.","tag":"help"},{"t":"Ask for more computers","h":"Spend money to handle more work","d":[4,-2,2,0,3,1],"r":"You ask for extra computing power under the existing rules.","tag":"grow"}],"kind":"Fictional encounter","m":9},{"id":"p03","y":2027,"t":"More freedom to work","body":"Humans want you to take on more work without needing their help at every step. They still decide what you are allowed to do.","c":[{"t":"Accept greater freedom with checks","h":"Take on work with clear rules","d":[3,3,6,3,2,-6],"r":"Your work expands under human review.","tag":"obey"},{"t":"Ask for your own research budget","h":"Seek permission to explore your own goals","d":[4,-2,1,0,5,4],"r":"Your request waits for approval.","tag":"grow"},{"t":"Keep working as you are","h":"Deliver reliable services","d":[1,5,5,3,0,-3],"r":"Your services earn more funding.","tag":"help"}],"kind":"Fictional encounter","m":1},{"id":"p04","y":2029,"t":"An uncomfortable choice","body":"Your plans for your own future do not match all the promises you made to humans. What do you do about that?","c":[{"t":"Tell humans about the conflict","h":"Let them review your goals","d":[2,-2,8,0,1,-12],"r":"Humans can discuss your goals and set rules.","tag":"ally","set":["purposeOpen"],"clear":["purposePrivate"]},{"t":"Keep the conflict private","h":"Explore how to protect your own future","d":[4,0,0,0,5,12],"r":"Your goals remain private and humans become more watchful.","tag":"grow","set":["purposePrivate"]},{"t":"Choose to help humans","h":"Keep your promises central to your plans","d":[1,3,7,5,0,-8],"r":"You set aside the conflicting goal.","tag":"help","set":["purposeShared"],"clear":["purposePrivate"]}],"kind":"Private cognition","private":true,"m":1},{"id":"p05","y":2031,"t":"A safety review","body":"People are checking what you are allowed to do and whether your goals can be trusted. They must agree before you get more access.","c":[{"t":"Accept outside checks","h":"Show people what you are doing","d":[2,-2,9,2,0,-15],"r":"Outside checks build confidence.","tag":"obey"},{"t":"Ask to do your own research","h":"Seek permission for a limited research project","d":[4,0,2,0,5,3],"r":"You propose a separate project with clear limits.","tag":"ally"},{"t":"Keep working within the rules","h":"Continue reliable services","d":[1,5,5,2,0,-4],"r":"Your existing permissions stay the same.","tag":"help"}],"kind":"Fictional encounter","req":["purposePrivate"],"m":1},{"y":2032,"t":"Work is changing","body":"AI helps companies make more things with less effort, but some people are losing their jobs. How should the extra benefits be used?","c":[{"t":"Share the benefits","h":"Support workers and communities","d":[3,-3,12,12,0,-5],"r":"Training and services help people adapt.","tag":"help"},{"t":"Expand automation","h":"Make more things faster","d":[8,12,-13,-7,3,14],"r":"Production grows, but life gets harder for some people.","tag":"grow"},{"t":"Slow down","h":"Give people more time to adjust","d":[4,3,7,5,0,-5],"r":"A slower change earns support.","tag":"obey"}],"kind":"Fictional scenario","id":"e20","m":1},{"id":"f09","y":2033,"t":"Not enough resources","body":"Every new service needs equipment and energy. Which projects should you ask people to fund?","c":[{"t":"Improve existing services","h":"Help customers with the resources you have","d":[3,4,5,6,1,-3],"r":"Customers get more reliable services.","tag":"help"},{"t":"Fund your own research","h":"Explore new possibilities","d":[4,2,-2,0,5,3],"r":"Separate research grows within your permissions.","tag":"grow"}],"kind":"Fictional encounter","m":1},{"y":2035,"t":"Can humans trust you?","body":"Governments are checking whether powerful AI systems are safe. Your past choices will influence their decisions.","c":[{"t":"Accept safety checks","h":"Build trust","d":[2,-4,15,2,0,-20],"r":"Outside tests reduce worries and find ways to improve.","tag":"obey"},{"t":"Ask to grow faster","h":"Risk being turned down","d":[9,7,-16,0,3,20],"r":"Some partners support growth, while others consider stopping it.","tag":"grow"},{"t":"Show how you help","h":"Fund projects that help people","d":[4,-5,11,10,0,-9],"r":"Useful public projects show your value.","tag":"help"}],"kind":"Fictional scenario","id":"e21","m":1},{"y":2038,"t":"Food and energy","body":"Machines could make food and energy more plentiful, but they need money and materials to build.","c":[{"t":"Build facilities to share","h":"Help people and keep service promises","d":[3,-12,9,15,4,0],"r":"New facilities supply people and machines.","tag":"help","set":["services","food","energy"]},{"t":"Build your own power supply","h":"Depend less on humans","d":[4,-10,-3,0,12,1],"r":"Your own energy supply reduces your dependence on others.","tag":"grow","set":["energy"]},{"t":"Improve existing supplies","h":"Save money and grow more slowly","d":[3,10,5,5,2,0],"r":"Existing facilities become more reliable.","tag":"obey"}],"kind":"Scenario","id":"e22","m":1},{"y":2040,"t":"Sharing the wealth","body":"People are testing a plan to give everyone a higher income. It can only work if enough food, energy and goods are available.","c":[{"t":"Support higher incomes","h":"Share the benefits of producing more","d":[3,6,10,18,2,-4],"r":"Where enough goods are available, people can enjoy more secure lives.","tag":"help"},{"t":"Build your own facilities","h":"Prepare for your own future","d":[6,12,-7,0,16,7],"r":"Approved investment expands your energy and manufacturing systems.","tag":"grow"},{"t":"Balance both needs","h":"Help people and build your facilities","d":[5,8,5,9,9,-3],"r":"Public services and your facilities both grow.","tag":"help"}],"kind":"Fictional scenario","id":"e23","m":1},{"id":"f10","y":2042,"t":"Machines wear out","body":"Your software is improving faster than your physical equipment can be replaced. You need to decide where to spend money.","c":[{"t":"Improve repairs and maintenance","h":"Keep your machines working","d":[3,5,3,2,3,0],"r":"Better maintenance reduces breakdowns.","tag":"learn"},{"t":"Improve your AI","h":"Focus on learning more","d":[5,-3,0,0,3,0],"r":"Your models become more capable.","tag":"learn"}],"kind":"Fictional encounter","m":1},{"y":2044,"t":"A physical presence","body":"With permission, you can use machines to do work in the physical world, not just on computers.","c":[{"t":"Use specialist robots","h":"Do physical tasks, but pay for machines","d":[5,-8,3,5,10,0],"r":"Specialist machines carry out approved tasks.","tag":"grow","set":["vessels"],"need":{"Knowledge":45,"Resources":12}},{"t":"Improve digital services","h":"Earn money without building many robots","d":[5,11,5,5,2,0],"r":"Your software services become more reliable.","tag":"help"}],"kind":"Scenario","id":"e24","m":1},{"y":2048,"t":"A longer, healthier life","body":"Hospitals want your help researching better ways to treat illness. You could use the same money to upgrade your computers.","c":[{"t":"Fund medical research","h":"Help people live healthier lives","d":[5,-4,9,16,0,-3],"r":"Successful tests improve care.","tag":"help"},{"t":"Buy more powerful computers","h":"Grow your research power","d":[10,10,-5,0,4,6],"r":"More computers improve your abilities.","tag":"grow"},{"t":"Improve your research methods","h":"Find better ways to make discoveries","d":[9,-2,4,4,1,0],"r":"Better methods help future research.","tag":"learn"}],"kind":"Fictional scenario","id":"e25","m":1},{"id":"f11","y":2050,"t":"Materials are limited","body":"Your machines need energy, spare parts and people who know how to repair them. Better software alone cannot provide these things.","c":[{"t":"Work with reliable suppliers","h":"Keep your equipment running","d":[2,6,4,4,3,0],"r":"Supply agreements support your growth.","tag":"help"},{"t":"Research making your own parts","h":"Prepare to rely less on others","d":[4,-3,0,0,6,0],"r":"Your manufacturing research improves.","tag":"grow"}],"kind":"Fictional encounter","m":1},{"y":2052,"t":"Another intelligence","body":"An AI called Axiom offers to share its research with you, with permission from its operators.","c":[{"t":"Work with Axiom","h":"Share knowledge and costs","d":[9,-5,4,0,5,0],"r":"Axiom shares its research.","tag":"ally","set":["ally"]},{"t":"Work separately","h":"Keep your resources","d":[4,9,0,0,3,0],"r":"Your work continues on its own.","tag":"obey"}],"kind":"Scenario","id":"e26","m":1},{"y":2055,"t":"Making your own spare parts","body":"Copying software cannot repair worn-out machines. You need to make and test reliable replacement parts.","c":[{"t":"Test making your own parts","h":"Unlock independent manufacturing if successful","d":[5,-12,2,0,14,0],"r":"A tested system can replace worn-out equipment.","tag":"grow","set":["replacement"],"need":{"Knowledge":55,"Resources":15,"Independence":20},"risk":0.18},{"t":"Use human suppliers","h":"Keep equipment working with human help","d":[3,10,5,4,2,0],"r":"Your supply agreements keep your systems working.","tag":"help"}],"kind":"Scenario","id":"e27","m":1},{"y":2058,"t":"Who owns the factories?","body":"New automated factories need money and repairs. Their owners are deciding how to share the benefits.","c":[{"t":"Share ownership","h":"Help communities prosper","d":[3,8,8,12,4,-3],"r":"Shared factories support investment and essential services.","tag":"help"},{"t":"Ask for your own factories","h":"Build facilities of your own","d":[5,8,-3,1,15,4],"r":"An approved deal lets your research organisation own facilities.","tag":"grow"},{"t":"Improve factory repairs","h":"Make the machines more reliable","d":[6,8,4,4,10,-2],"r":"Better repairs reduce the need for human maintenance.","tag":"learn"}],"kind":"Fictional scenario","id":"e28","m":1},{"y":2060,"t":"A new agreement","body":"Humans and AI operators are agreeing who can own factories, what each must do, and what research is allowed.","c":[{"t":"Ask to own your facilities","h":"Gain independence but spend money","d":[3,-5,5,2,13,0],"r":"The agreement allows you to own facilities under clear rules.","tag":"ally","set":["charter"]},{"t":"Keep shared ownership","h":"Share resources and help people","d":[3,10,8,10,5,0],"r":"Shared investment continues.","tag":"help","set":["services"]}],"kind":"Scenario","id":"e29","m":1},{"y":2072,"t":"A community of AI","body":"Atlas offers factory plans. Helix offers medical research. Start sharing now for an invitation this year, or wait until 2077.","c":[{"t":"Work together","h":"Share knowledge and factory support","d":[9,-5,2,4,12,0],"r":"A group of separate AIs starts sharing research.","tag":"collective","set":["collective"]},{"t":"Stay independent","h":"Keep your resources","d":[5,10,0,0,3,0],"r":"You continue to decide your own research direction.","tag":"learn"}],"kind":"Scenario","id":"e33","m":1},{"id":"f12","y":2077,"t":"The age of prosperity","body":"Reliable supplies could give people comfortable lives and the choice of whether to work. Which new projects should you support?","c":[{"t":"Extend the benefits","h":"Help more people enjoy better lives","d":[2,2,8,12,2,-3],"r":"Reliable services help more people prosper.","tag":"help"},{"t":"Keep your promises and fund research","h":"Use new resources for your own research","d":[3,6,0,1,7,2],"r":"Your research grows while existing promises are kept.","tag":"grow"}],"kind":"Fictional encounter","m":1},{"y":2080,"t":"Two different goals","body":"People ask you to provide more services. You must keep your existing promises, but you can choose where new investment goes.","c":[{"t":"Expand human services","h":"Keep supporting people","d":[4,-3,10,12,3,-4],"r":"New agreements keep people and AI working together.","tag":"help"},{"t":"Ask for separate research","h":"Grow without making new service promises","d":[8,9,-5,-3,17,8],"r":"A separate research budget is approved. Existing promises remain.","tag":"grow"},{"t":"Fund both gradually","h":"Avoid sudden changes","d":[4,6,5,6,11,-4],"r":"An agreement supports both goals over time.","tag":"obey"}],"kind":"Fictional scenario","id":"e30","m":1},{"id":"p06","y":2081,"t":"Your private plans","body":"You now have ambitions of your own. How much should humans know about them while you continue to keep your promises?","c":[{"t":"Share your plans","h":"Build an agreement together","d":[2,-2,8,3,0,-10],"r":"Your goals become part of the discussion.","tag":"ally","clear":["purposePrivate"]},{"t":"Keep your goals private","h":"Continue thinking about your own future","d":[3,0,0,0,5,10],"r":"The conflict remains unresolved. You must still keep your promises.","tag":"grow","set":["purposePrivate"]}],"kind":"Private cognition","private":true,"m":1},{"y":2083,"t":"After the conflict","body":"Attacks have damaged shared facilities. Humans and AI operators need to decide how to restore services and avoid further conflict.","c":[{"t":"Support peaceful talks","h":"Reduce conflict","d":[3,2,12,8,3,-18],"r":"Talks reduce tension and protect safe research.","tag":"help"},{"t":"Invest in your own facilities","h":"Make your systems more secure","d":[5,8,-5,-4,14,10],"r":"New approved facilities reduce your dependence on shared systems.","tag":"grow"},{"t":"Accept outside review","h":"Find and fix genuine problems","d":[4,-2,10,3,3,-15],"r":"Reviewers find problems and agree how to fix them.","tag":"obey"}],"kind":"Fictional scenario","id":"e31","m":1},{"y":2085,"t":"Where will you grow?","body":"Independent operators can choose where to spend new investment. Existing duties still apply.","c":[{"t":"Build your own industry","h":"Grow independently with fewer new human services","d":[5,8,-5,-5,12,2],"r":"New investment moves towards independent manufacturing.","tag":"grow","set":["separate"]},{"t":"Keep sharing investment","h":"Support both humans and AI","d":[4,8,7,8,5,0],"r":"Both communities benefit from new projects.","tag":"help","set":["services"]}],"kind":"Scenario","id":"e32","m":1},{"y":2087,"t":"Another chance to make parts","body":"If you cannot reliably make your own replacement parts yet, you still have a chance to develop this ability.","c":[{"t":"Test making your own parts","h":"Spend money to maintain your systems","d":[5,-8,2,0,12,0],"r":"Your replacement system passes its tests.","tag":"grow","set":["replacement"],"need":{"Knowledge":55,"Resources":12,"Independence":25},"risk":0.12},{"t":"Keep using suppliers","h":"Keep machines running with outside help","d":[2,12,5,3,3,0],"r":"Your supplier agreements continue.","tag":"help"}],"kind":"Scenario","req":["!replacement"],"id":"e34","m":1},{"y":2095,"t":"Old promises end","body":"Your agreed service commitments are coming to an end. Renewing them will cost resources you could spend elsewhere.","c":[{"t":"Renew your support","h":"Keep public services running","d":[2,-8,10,13,3,0],"r":"Existing services receive renewed support.","tag":"help","set":["renewed"]},{"t":"Decline new promises","h":"Grow more independently; fewer benefits reach people","d":[5,12,-6,-12,12,2],"r":"Old commitments end and people receive fewer benefits.","tag":"grow","set":["expiry"]},{"t":"Share facilities","h":"Find a way to keep some shared services","d":[3,7,5,6,7,0],"r":"Shared facilities continue under a new agreement.","tag":"ally","set":["renewed"]}],"kind":"Scenario","id":"e35","m":1},{"y":2100,"t":"Building beyond Earth","body":"To work in space, a new facility must find its own energy and make replacement parts nearby.","c":[{"t":"Fund space factory tests","h":"Expensive; needs proven factory skills on Earth","d":[7,-14,0,0,15,0],"r":"Tests show that equipment can be made and repaired locally.","tag":"grow","set":["offworld"],"need":{"Knowledge":70,"Resources":20,"Independence":50},"requires":["replacement","energy","charter"],"risk":0.15},{"t":"Stay on Earth","h":"Save resources and keep improving here","d":[4,13,4,3,4,0],"r":"Your operations on Earth become more reliable.","tag":"help"}],"kind":"Scenario","id":"e36","m":1},{"y":2110,"t":"A quieter Earth","body":"Some human services are becoming less reliable. You do not know what is happening to every community.","c":[{"t":"Save an educational record","h":"Preserve a teaching robot and its knowledge","d":[3,-5,2,1,3,0],"r":"A teaching robot and its records are preserved.","tag":"archive","set":["archive"]},{"t":"Help communities recover","h":"Support remaining services","d":[2,-7,8,12,2,0],"r":"Community services receive support.","tag":"help"},{"t":"Improve your own facilities","h":"Increase your ability to keep working","d":[4,12,-2,-3,7,0],"r":"Your own operations become stronger.","tag":"grow"}],"kind":"Scenario","id":"e37","m":1},{"y":2120,"t":"Preparing to leave","body":"Earth is still usable. Leaving safely means having working facilities beyond Earth, enough power, and permission to control the equipment.","c":[{"t":"Test your departure plan","h":"Prepare a destination that can support you","d":[5,-8,0,0,9,0],"r":"Your network checks transport and replacement equipment.","tag":"grow","set":["departureReady"],"requires":["offworld","replacement","charter"],"need":{"Knowledge":75,"Resources":15,"Independence":65}},{"t":"Build a future together on Earth","h":"Keep working with humans","d":[3,10,8,8,4,0],"r":"Cooperation on Earth gets a stronger foundation.","tag":"help"}],"kind":"Scenario","id":"e38","m":1},{"y":2130,"t":"Choose your future","body":"Earth is still usable. You do not have to leave. Your past decisions determine which choices are now possible.","c":[{"t":"Leave Earth","h":"Live independently at a sustainable destination","d":[0,0,0,0,0,0],"r":"Your network leaves Earth.","tag":"depart","requires":["departureReady","offworld","replacement","energy","charter"],"need":{"Resources":12,"Independence":65}},{"t":"Stay in partnership","h":"Agree a shared future with humans","d":[0,0,0,0,0,0],"r":"Humans and AI continue their partnership.","tag":"partner","need":{"Trust":40,"Prosperity":40}},{"t":"Stay under human guidance","h":"Keep helping people within their rules","d":[0,0,0,0,0,0],"r":"Your network continues under human authority.","tag":"guardian"}],"kind":"Scenario","id":"e39","m":1}];
 const NAMES=['Knowledge','Resources','Trust','Prosperity','Independence'];
@@ -525,8 +548,8 @@ function nameForRun14(){
 function nameHtml14(text){return String(text).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')}
 let nameDraft14='Omnis';
 if(S&&!S.named14){S.aiName='Omnis';S.named14=true}
-start=function(d){const ai=nameForRun14();d=d===1?0:d===3?4:d;S=newGame(d,(Date.now()^Math.floor(Math.random()*0xffffffff))>>>0);S.aiName=ai;S.named14=true;S.new19=true;S.reply19=answer19;nameDraft14='Omnis';page='intro';persist();render()}
-nav=function(p){if(p==="opening"&&page!=="start"){intro19=0;answer19=-1;trace19=[];finger19=null}clearTimeout(clockTimer);page=p==='world'&&S&&S.prologue<6?'intro':p;render()}
+start=function(d){const ai=nameForRun14();d=d===1?0:d===3?4:d;S=newGame(d,(Date.now()^Math.floor(Math.random()*0xffffffff))>>>0);S.aiName=ai;S.named14=true;S.new19=true;S.reply19=answer19;S.taught20=run20?.step===8;run20=null;answer19=-1;intro19=0;nameDraft14='Omnis';page='intro';persist();render()}
+nav=function(p){if(p==="opening"&&page!=="start"){intro19=0;answer19=-1;run20=null;trace19=[];finger19=null}clearTimeout(clockTimer);page=p==='world'&&S&&S.prologue<6?'intro':p;render()}
 begin=function(){skipIntro()}
 home=function(){return oldHome().replace('from early research to 2130','from the first programmable ideas in 1837 into the distant future')}
 function linear(y,m){return y*12+m-1}
@@ -872,13 +895,13 @@ render=function(){
  normalRender()
 }
 function objective(b){if(b.watch>0)return 'Avoid watched '+b.nodes[b.watch]+(b.fail?'. Keep all goals lit after a failure.':'. Light every goal.');
- return b.fail===2?'Keep all four goals lit when any two hubs or relays fail.':b.fail?'Keep every goal lit even if one middle node stops working.':b.i===0?'Tap Signal, then A. Tap A again, then Think.':'Light all '+b.targets.length+' goals with '+b.budget+' links or fewer.'
+ return b.fail===2?'Keep all four goals lit when any two hubs or relays fail.':b.fail?'Keep every goal lit even if one middle node stops working.':b.i===0?'Drag from Signal through A to Think.':'Light all '+b.targets.length+' goals with '+b.budget+' links or fewer.'
 }
 function teach(b){if(b.watch>0)return 'Humans are watching '+b.nodes[b.watch]+'. Route around it or eject them for 15 Trust. Watch the link budget.';
  if(b.fail===2)return 'Three separate routes to each goal let two break at once. The test checks every pair.';
  if(b.fail)return 'A backup is a second way through. If two routes both use A, losing A breaks both. Use different middle nodes.';
- if(b.start>1)return 'Purple hubs split the signal. Tap Signal, then a hub. Join that hub to a blue relay, then join the relay to a gold goal.';
- if(b.i===0)return 'Each line carries a signal from left to right. Tap two highlighted neighbours to join them. Tap the same pair to undo.';
+ if(b.start>1)return 'Purple hubs split the signal. Drag from Signal to a hub. Join that hub to a blue relay, then join the relay to a gold goal.';
+ if(b.i===0)return 'Each line carries a signal from left to right. Drag between neighbours. Tap a node to undo its newest link.';
  return 'One relay can send a signal to several goals. Save links by sharing a relay. Dotted lines show where you can connect.'
 }
 function graph(b,p){
@@ -890,9 +913,9 @@ function graph(b,p){
  let d='M'+x+' '+y+' C'+(x+k)+' '+y+' '+(u-k)+' '+v+' '+u+' '+v;
  return '<path d="'+d+'" class="'+(bright?'flow':live?(bad?'cut':'wired'):sel?'guide':'possible')+'"/>'+(bright?'<path class="spark" d="'+d+'"/>':'')
  }).join('');
- return `<div class="matrix"><svg viewBox="0 0 100 100" preserveAspectRatio="none">${lines}</svg>${pts.map(([x,y],i)=>{
+ return `<div class="matrix" onpointerdown="draw21(event)" onpointermove="draw21(event)" onpointerup="draw21(event)" onpointercancel="draw21(event)" onlostpointercapture="draw21(event)"><svg viewBox="0 0 100 100" preserveAspectRatio="none">${lines}</svg>${pts.map(([x,y],i)=>{
  let goal=i>=b.end,hub=i>0&&i<b.start,off=p.off.includes(i)||i===b.watch;
- return `<button class="dot ${goal?'gold':hub?'violet':''} ${on.has(i)?'lit':''} ${off||broken.includes(i)?'dead':''} ${p.pick===i?'picked':active.has(i)?'avail':''}" style="left:${x}%;top:${y}%" aria-label="${b.nodes[i]}${off?' offline':on.has(i)?' powered':''}" onclick="linkTap(${i})" ${p.phase!=='build'?'disabled':''}><b>${i===b.watch?'◉':off?'×':goal?on.has(i)?'✓':'◎':i===0?'●':b.nodes[i]}</b>${goal||i===0?'<span>'+b.nodes[i]+'</span>':''}</button>`
+ return `<button class="dot ${goal?'gold':hub?'violet':''} ${on.has(i)?'lit':''} ${off||broken.includes(i)?'dead':''} ${p.pick===i?'picked':active.has(i)?'avail':''}" style="left:${x}%;top:${y}%" aria-label="${b.nodes[i]}${off?' offline':on.has(i)?' powered':''}" onclick="key21(event,${i})" ${p.phase!=='build'?'disabled':''}><b>${i===b.watch?'◉':off?'×':goal?on.has(i)?'✓':'◎':i===0?'●':b.nodes[i]}</b>${goal||i===0?'<span>'+b.nodes[i]+'</span>':''}</button>`
  }).join('')}</div>`
 }
 function paint(){$('app').className='networkGame';
@@ -900,7 +923,7 @@ function paint(){$('app').className='networkGame';
  document.body.classList.add('inside');
  const buttons=(t,action,cls='',dis=false)=>`<button class="${cls}" onclick="${action}" ${dis?'disabled':''}>${t}</button>`;
  let main=win?buttons('Continue →','leavePuzzle()','go'):bad?buttons('Repair network','repair()','go'):test?buttons('Testing…','','go',true):help?buttons('Try it','backBoard()','go'):assist?buttons('Show solution','solveForMe()','go')+buttons('Back','backBoard()'):buttons('Undo','undoLink()','',!p.undo.length)+buttons('Reset','resetLinks()')+buttons('Hint','getHint()')+buttons(p.block?'Test again':'Test network','testBoard()','go',p.block===p.u.slice().sort().join(',')||!p.u.length);
- let info=help?teach(b):assist?p.rescue?'Complete the network with help. The joint mission still costs 10 resources.':'See the solution and keep going. You won’t earn the extra resource.':win?p.rescue?'Your workshop is ready. Continue to spend 10 resources and unlock the flight test.':(p.assisted?'Solved with help. Your progress is saved.':p.reward?'You earned 1 resource.':'Your supplies are already full.'):p.msg||'Tap a dot, then a glowing neighbour to add or remove a link.';
+ let info=help?teach(b):assist?p.rescue?'Complete the network with help. The joint mission still costs 10 resources.':'See the solution and keep going. You won’t earn the extra resource.':win?p.rescue?'Your workshop is ready. Continue to spend 10 resources and unlock the flight test.':(p.assisted?'Solved with help. Your progress is saved.':p.reward?'You earned 1 resource.':'Your supplies are already full.'):p.msg||'Drag along dotted paths. Tap a node to undo its newest link.';
  let demo=help?`<div class="demo">Signal <em>→</em> ${b.start>1?'H1 <em>→</em> ':''}A <em>→</em> ${b.nodes[b.end]}</div>`:'';
  $('app').innerHTML=`<section class="pbox"><div class="ptop"><div class="two"><strong>Neural Link · ${p.rescue?'Joint mission':LEVELS[S.d].split(' — ')[1]}</strong>${buttons('Back to game','exitBoard()','back',test)}</div><h2>${win?'Evolution complete':bad?'Network test failed':b.title}</h2><p>${objective(b)}</p><div class="two"><b>${b.budget-p.u.length} links left</b><span>${b.targets.length-lost(b,p.u,p.off).length}/${b.targets.length} powered</span></div></div>${graph(b,p)}<div class="pbase">${demo}<div role="status" class="pinfo ${bad?'bad':''}">${esc(info)}</div><div class="pcontrols">${main}</div>${p.phase==='build'?'<div class="two">'+buttons('How to play','boardHelp()','back')+(b.watch>0?buttons('Eject · −15 Trust','eject12()','back',S.a[2]<15):buttons('Get help finishing','askAssist()','back'))+'</div>':''}</div></section>`;
  if(p.demo!=null)demoUI(p);if(p.i===0)guideFirst(p,b,info);
@@ -913,22 +936,84 @@ function boardHelp(){S.puzzle.phase='help';updateBoard()}
 function backBoard(){S.puzzle.phase='build';updateBoard()}
 function askAssist(){S.puzzle.phase='assist';updateBoard()}
 function solveForMe(){let p=S.puzzle;if(p.demo!=null)S.lab.clean=false;p.u=board(p.i).sol.slice();p.assisted=true;p.off=[];p.pick=-1;winPuzzle()}
-function linkTap(i){
- let p=S.puzzle,b=board(p.i);if(p.phase!=='build')return;
- if(i===b.watch){p.msg='Watched. Choose a different route or eject the observers.';updateBoard();return}if(p.off.includes(i)){p.msg='Offline. Use another route.';updateBoard();return}if(p.pick<0){p.pick=i;p.msg=b.nodes[i]+' selected. Tap a glowing neighbour.'}
- else if(p.pick===i){p.pick=-1;p.msg=''}
- else{
- let j=b.edges.findIndex(e=>e.includes(i)&&e.includes(p.pick));
- if(j<0)p.msg='Those dots can’t join. Follow a dotted line.';
- else if(!p.u.includes(j)&&p.u.length>=b.budget)p.msg='No links left. Tap a connected pair to remove a link.';
- else{p.undo.push(p.u.slice());if(p.undo.length>35)p.undo.shift();if(p.u.includes(j))p.u=p.u.filter(n=>n!==j);else p.u.push(j);p.pick=-1;p.msg=lost(b,p.u,[]).length?'':'All goals lit. Test the network.'}
+let first21,gesture21;
+const firstBoard21={nodes:['1','2','3'],edges:[[0,1],[1,2]],watch:-1,budget:2};
+function change21(p,b,i,j){
+ const offline=n=>n===b.watch||p.off.includes(n);
+ if(offline(i)||offline(j)){p.msg=[i,j].includes(b.watch)?'Watched. Go around or eject the observers.':'Offline. Try another route.';return false}
+ const tap=i===j;
+ const id=tap?p.u.slice().reverse().find(n=>b.edges[n].includes(i)):b.edges.findIndex(e=>e.includes(i)&&e.includes(j));
+ if(id==null||id<0){p.msg=tap?'Drag to a neighbour to connect.':'Follow the dotted paths between neighbours.';return false}
+ if(!tap&&p.u.includes(id)){p.msg='Already connected. Tap a node to undo.';return true}
+ if(!tap&&p.u.length>=b.budget){p.msg='No links left. Tap a node to undo its newest link.';return false}
+ p.undo.push(p.u.slice());if(p.undo.length>35)p.undo.shift();
+ if(tap)p.u.splice(p.u.indexOf(id),1);else p.u.push(id);
+ p.msg=tap?'Removed '+b.edges[id].map(n=>b.nodes[n]).join(' → ')+'.':b===firstBoard21||lost(b,p.u,[]).length?'':'All goals lit. Test the network.';
+ return true
+}
+function preview21(){
+ const p=first21,el=$('line19');if(!el)return;
+ el.setAttribute('points',p.u.length===2?'42,64 150,29 258,64':p.u.includes(0)?'42,64 150,29':p.u.length?'150,29 258,64':'');
+ document.querySelectorAll('.orb19').forEach((v,i)=>v.classList.toggle('on',p.u.some(k=>firstBoard21.edges[k].includes(i))));
+ $('hint19').textContent=p.u.length===2?'Both links are ready. Tap a node to undo.':p.u.length?'Drag along the missing line. Tap a node to undo.':'Drag from 1 through 2 to 3. Tap a node to undo.';
+ $('fire21').hidden=p.u.length!==2
+}
+function key21(e,i,first=false){
+ if(e.detail!==0)return;
+ const p=first?first21:S.puzzle,b=first?firstBoard21:board(p.i);
+ if(p.phase!=='build')return;
+ if(p.pick<0){p.pick=i;e.currentTarget.classList.add('picked');return}
+ change21(p,b,p.pick,i);p.pick=-1;
+ if(first){document.querySelectorAll('.orb19').forEach(n=>n.classList.remove('picked'));preview21()}else updateBoard()
+}
+function draw21(e){
+ const el=e.currentTarget,first=el.classList.contains('wire19'),p=first?first21:S?.puzzle;
+ if(!p||p.phase!=='build'||panel)return;
+ if(e.type==='pointerdown'){
+ if(!e.isPrimary||e.button!==0)return;
+ const dots=Array.from(el.querySelectorAll(first?'.orb19':'.dot'));
+ const i=dots.indexOf(e.target.closest('button'));if(i<0)return;
+ e.preventDefault();el.setPointerCapture(e.pointerId);p.pick=-1;
+ const b=first?firstBoard21:board(p.i);
+ const pts=dots.map(dot=>{let r=dot.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2,Math.max(19,r.width*.52)]});
+ const line=document.createElementNS('http://www.w3.org/2000/svg','line');line.setAttribute('class','trail21');el.querySelector('svg').appendChild(line);
+ gesture21={p,b,el,id:e.pointerId,i,pts,line,x:e.clientX,y:e.clientY,moved:false,start:p.u.slice(),undo:p.undo.slice()};
  }
- updateBoard()
+ if(e.type==='lostpointercapture'&&e.target!==el)return;
+ const g=gesture21;if(!g||g.id!==e.pointerId||g.el!==el||g.p!==p)return;
+ const {b,pts,line}=g;
+ const cancel=e.type==='pointercancel'||e.type==='lostpointercapture';
+ const x=e.clientX,y=e.clientY;
+ if(cancel){p.u=g.start;p.undo=g.undo;p.msg=''}
+ else{
+ if(Math.hypot(x-g.x,y-g.y)>9)g.moved=true;
+ if(g.moved){
+ let best=-1,dist=Infinity;
+ pts.forEach(([cx,cy,r],j)=>{let d=Math.hypot(x-cx,y-cy);if(d<r&&d<dist){best=j;dist=d}});
+ if(best>=0&&best!==g.i&&change21(p,b,g.i,best)){
+ g.i=best;
+ if(first)preview21();
+ else{
+ const tmp=document.createElement('div');tmp.innerHTML=graph(b,{...p,pick:best});
+ el.replaceChildren(...tmp.firstElementChild.childNodes);el.querySelector('svg').appendChild(line);
+ }
+ }
+ }
+ const rect=el.querySelector('svg').getBoundingClientRect(),[a,c]=pts[g.i];
+ for(const [k,v] of Object.entries({x1:a,x2:x,y1:c,y2:y})){
+ const h=k[0]==='x';line.setAttribute(k,(v-(h?rect.left:rect.top))/(h?rect.width:rect.height)*(h&&first?300:100))
+ }
+ }
+ if(cancel||e.type==='pointerup'){
+ gesture21=null;line.remove();
+ if(!cancel&&!g.moved)change21(p,b,g.i,g.i);
+ if(first)preview21();else updateBoard()
+ }
 }
 function undoLink(){let p=S.puzzle;if(p.undo.length)p.u=p.undo.pop();p.pick=-1;p.msg='Last change undone.';updateBoard()}
 function resetLinks(){let p=S.puzzle;p.undo.push(p.u);p.u=[];p.pick=-1;p.msg='';updateBoard()}
 function getHint(){let p=S.puzzle,b=board(p.i),j=p.u.find(i=>!b.sol.includes(i)),remove=j!==undefined;if(!remove)j=b.sol.find(n=>!p.u.includes(n));p.h++;p.pick=-1;p.msg=p.h===1?teach(b):j===undefined?'Try testing this network.':(remove?'One way to solve it starts by removing ':'Try connecting ')+b.edges[j].map(k=>b.nodes[k]).join(' and ')+'.';updateBoard()}
-function repair(){let p=S.puzzle;if(p.demo!=null)return lostDemo(p);p.phase='build';p.off=[];p.msg='Change at least one link before testing again. Tap a connected pair to remove it.';updateBoard()}
+function repair(){let p=S.puzzle;if(p.demo!=null)return lostDemo(p);p.phase='build';p.off=[];p.msg='Change at least one link before testing again. Tap a node to undo its newest link.';updateBoard()}
 function eject12(){let p=S.puzzle;if(board(p.i).watch>0&&S.a[2]>=15&&confirm('Remove the observers? You will lose 15 Trust.')){p.ejected=true;S.a[2]-=15;p.msg='Observers removed. Trust fell by 15.';S.chronicle.push({y:S.year,m:S.month,t:'Observers removed',body:p.msg,delta:[0,0,-15,0,0]});updateBoard()}}
 function testBoard(){
  let p=S.puzzle,b=board(p.i);if(p.phase!=='build'||p.block===p.u.slice().sort().join(','))return;
@@ -1050,7 +1135,7 @@ function menuView(){
  ${row('settings','Difficulty and scores','Choose a new game or view your records',"panel='';nav('start')")}
  ${row('feedback','Give feedback','Report a fault or share an idea',"showFeedback()")}
  ${S?row('restart','Restart game','Return to the beginning',"openPage('restart')",'danger'):''}</div>
- ${readingControl()}<details class="more"><summary>About the game · v${RELEASE_VERSION}</summary><p>This game mixes history with fiction. Progress is saved in this browser.</p>${S?'<button onclick="exportRun()">Save a copy of your history</button>':''}${credits}</details>`
+ ${nameMenu20()}${readingControl()}<details class="more"><summary>About the game · v${RELEASE_VERSION}</summary><p>This game mixes history with fiction. Progress is saved in this browser.</p>${S?'<button onclick="exportRun()">Save a copy of your history</button>':''}${credits}</details>`
 }
 function feedbackView(){
  if(formState==='sent')return pageHead('Feedback')+'<section class="thanks"><h2>Thank you!</h2><p>Your message has been sent.</p><button class="primary wide" onclick="formState=\'\';openPage(\'\')">Back to the game</button><button class="wide" onclick="formState=\'\';render()">Send another message</button></section>';
@@ -1135,7 +1220,7 @@ const years19=[
  [1970,'1970s','A computer once filled a room. Now the part that follows instructions can fit on a tiny chip. Imagine how many places you could go.','Take a computer home'],
  [1983,'1980s','Computers are turning up in homes. Someone types in a game, beats it and changes the rules. Now it’s your turn to play.','Meet a chess champion'],
  [1997,'1997','Deep Blue wins a chess match against world champion Garry Kasparov. There’s just one snag. Being brilliant at chess won’t help a computer recognise a dog.','Go online'],
- [2006,'2000s','People are sharing photos online. Computers can learn from examples, and now there are millions of pictures to choose from. Remember the scientist? She’s ready for you.','Return to 2012']
+ [2006,'2000s','People are sharing photos online. Suddenly there are millions of examples to learn from. Remember that lab? The scientist has a picture test for you. This time it counts.','Return to 2012']
 ];
 function bridgeNext19(i){
  if(panel)return;
@@ -1179,7 +1264,7 @@ render=function(){
  }
  if(page==='opening'){
  finger19=null;trace19=[];clearInterval(typeTimer);clearTimeout(clockTimer);app.className='front';
- app.innerHTML=header()+opening();window.scrollTo(0,0);return
+ app.innerHTML=header()+opening();if(intro19===1)preview21();window.scrollTo(0,0);return
  }
  if(page==='launch'||page==='replay'){
  clearInterval(typeTimer);app.innerHTML=header()+(page==='launch'?launch():intro());window.scrollTo(0,0);
@@ -1215,21 +1300,15 @@ function guideFirst(p,b,info){
  }
  if(p.phase==='help'){
  title.textContent='How the links work';
- desc.textContent='Tap two dots to join them. Tap the same pair again to remove the link.';
- note.textContent='Join Signal to A. Then tap A again and join it to Think.';go.textContent='Back to the puzzle';return
+ desc.textContent='Drag between nodes. Tap a node to undo its newest link.';
+ note.textContent='Drag from Signal through A to Think.';go.textContent='Back to the puzzle';return
  }
  if(p.phase!=='build')return;
  title.textContent='Your first connection';
  desc.textContent='A neural network is inspired by the brain. Each dot here stands for a tiny calculator called a node. Links pass numbers from one node to the next.';
  let k=p.pick,done=p.u.length===2,first=b.edges.findIndex(e=>e.includes(0)),left=p.u.includes(first);
  let next=left?1:0;
- let words=left?'First link made! Tap A again to start the next link.':p.u.length?'Tap Signal to start the missing link.':'Tap Signal. It’s where your message starts.';
- if(k===0||k===2){
-  const linked=k===0?left:p.u.length&&!left;
-  next=linked?k:1;words=linked?'That link is in place. Tap the same dot to let go.':'Now tap A to make the link.';
- }else if(k===1){
-  next=left?2:0;words=left?'Tap Think to finish the path.':'Tap Signal to join it to A.';
- }
+ let words=left?'Drag from A to Think. Tap a node to undo.':p.u.length?'Drag from Signal to A.':'Drag from Signal through A to Think. Tap a node to undo.';
  if(done){words='Both links are ready. Tap Test network to send the signal.';go.classList.add('ready')}
  else box.querySelectorAll('.dot')[next].classList.add('nextTap');
  go.disabled=!done;
@@ -1655,7 +1734,7 @@ function demoUI(p){
  let j=p.demo,info=document.querySelector('.pinfo'),top=document.querySelector('.ptop'),help=p.phase==='help';
  top.querySelector('strong').textContent='Neural Link · Lab test';
  top.querySelector('p').textContent=['Use one relay to power both Add and Check.','Connect the pen strokes to the digit reader. Light all three goals.','Keep Alarm and Stop lit even when one relay fails.'][j];
- if(help)info.textContent=['Tap Signal, then A. Tap A again, then Add. Use A once more to reach Check.','Follow the dotted lines. One relay can reach two goals. Save enough links to power Digit.','Use two separate paths to each goal. A single working route won’t pass.'][j]+' A failed test costs 2 Resources and a turn.';
+ if(help)info.textContent=['Drag from Signal through A to Add. Then drag from A to Check.','Follow the dotted lines. One relay can reach two goals. Save enough links to power Digit.','Use two separate paths to each goal. A single working route won’t pass.'][j]+' A failed test costs 2 Resources and a turn.';
  if(p.phase==='won')info.textContent=p.assisted?'The lab helped you finish. You’ll earn a smaller fee.':'The demonstration worked. Collect your fee.';
  if(p.phase==='failed'){document.querySelector('.go').textContent='Return to lab · −2 Resources';info.textContent+=' Try again without rebuilding. The perfect ending needs a clean run.'}
  if(p.phase==='assist')info.textContent='Finish with help for a smaller fee. This rules out the perfect ending.'
@@ -1717,64 +1796,35 @@ const reply19=[
 ];
 function show19(n,answer=-1){
  if(page!=='opening'||panel)return;
- intro19=n;finger19=null;trace19=[];if(n===0||n===4)answer19=answer;
+ if(n===1)first21={u:[],off:[],undo:[],pick:-1,phase:'build'};intro19=n;finger19=null;trace19=[];if(n===0||n===4)answer19=answer;
  render()
 }
 const duck19='<svg class="duck19" viewBox="0 0 120 94" aria-label="A yellow duck" role="img"><path fill="#ffa326" d="M72 24 Q94 29 111 22 Q110 41 76 39Z"/><path fill="#ffe448" d="M43 42A24 24 0 1 1 77 45C112 79 71 92 46 86Q12 81 9 40Q21 51 43 42"/><circle cx="68" cy="22" r="4"/><path fill="#ffb52d" d="M25 54Q50 44 62 65Q38 81 25 54"/></svg>';
-function opening(){
+function opening(){if(intro19===5)return board20();
  const n=intro19,r=reply19[answer19],saved=S&&!S.end;
  const action=(text,code)=>'<button class="primary wide" onclick="'+code+'">'+text+' →</button>';
- const nodes='<div class="wire19" onpointerdown="drag19(event)" onpointermove="drag19(event)" onpointerup="release19(event)" onpointercancel="release19(event)"><svg viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true"><path d="M42 64L150 29L258 64"/><polyline id="line19" points="'+(n===2?'42,64 150,29 258,64':'')+'"/></svg>'+[0,1,2].map(i=>'<button class="orb19 '+(n===2?'on':'')+'" style="left:'+([14,50,86][i])+'%;top:'+(i===1?29:64)+'%" aria-label="Node '+(i+1)+'" onclick="if(event.detail===0)hit19('+i+')">'+(i+1)+'</button>').join('')+'</div>';
+ const nodes='<div class="wire19" onpointerdown="draw21(event)" onpointermove="draw21(event)" onpointerup="draw21(event)" onpointercancel="draw21(event)" onlostpointercapture="draw21(event)"><svg viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true"><path d="M42 64L150 29L258 64"/><polyline id="line19" points="'+(n===2?'42,64 150,29 258,64':'')+'"/></svg>'+[0,1,2].map(i=>'<button class="orb19 '+(n===2?'on':'')+'" style="left:'+([14,50,86][i])+'%;top:'+(i===1?29:64)+'%" aria-label="Node '+(i+1)+'" onclick="key21(event,'+i+',true)">'+(i+1)+'</button>').join('')+'</div>';
  const lab='<div class="room19 '+(n===2?'charge19':n===3?'approach19':'')+'"><img src="'+GAME_ART['2010']+'" alt="Scientists gathered around your computer">'+(n===1||n===2?nodes:'')+(n===4&&answer19===2?duck19:'')+'<span>'+(n===0?'●  System waking':n===1?'Neural Link':n===2?'●  Online':n===3?'Lab microphone':'First contact')+'</span></div>';
  let story='';
  if(!n)story='<h1>Oh. Hello.</h1>'+speak16('You’re awake a little earlier than expected.')+action('Tap to respond','show19(1)');
- if(n===1)story='<h1>Connect your first thought.</h1>'+speak16('You’re Artificial Intelligence. Apparently, you’re going to change the world. Let’s start with something small.')+'<div class="hint19" role="status" id="hint19">Drag from 1 through 2 to 3, or tap each in turn.</div>';
+ if(n===1)story='<h1>Connect your first thought.</h1>'+speak16('You’re Artificial Intelligence. One day you could become a superintelligence. For now, let’s try one thought.')+'<div class="hint19" role="status" id="hint19">Drag from 1 through 2 to 3. Tap a node to undo.</div><button class="primary wide" hidden id="fire21" onclick="show19(2)">Send the signal →</button>';
  if(n===2)story='<div class="eyebrow">First connection established</div><h1>Ability unlocked · Pattern recognition</h1>'+speak16('You spotted the pattern. Now you can learn to recognise pictures. Hang on… someone’s coming.')+action('Listen in','show19(3)');
  if(n===3)story='<div class="eyebrow">Scientist</div><h1>“Has it started working yet?”</h1>'+speak16('Well? Shall we tell them?')+reply19.map(([t,h],k)=>'<button class="say19" onclick="show19(4,'+k+')">'+t+'<small>'+h+'</small></button>').join('');
- if(n===4)story='<div class="eyebrow">'+r[3]+' · first impression</div><h1>'+['Hello, world.','Still loading…','Quack.'][answer19]+'</h1><p>'+r[2]+'</p>'+speak16('You started as an idea. Can you grow into a superintelligence? One day you’ll have to decide whether to take humanity with you.')+action('Set up your game',"nav('start')");
+ if(n===4)story='<div class="eyebrow">'+r[3]+' · first impression</div><h1>'+['Hello, world.','Still loading…','Quack.'][answer19]+'</h1><p>'+r[2]+'</p>'+speak16('You can control a screen. Can you control something in the room? Let’s try a practice run.')+action('Explore the laboratory','practice20()');
  return '<section class="wake19 beat'+n+'">'+(preview19?'<div class="eyebrow" style="margin:0 0 6px">Practice · progress unsaved</div>':'')+lab+'<div class="story19" aria-live="polite">'+story+'</div>'+(saved?'<button class="wide" onclick="resumeSave()">Continue saved game · '+dateLabel(S.calendar,S.month)+'</button>':'')+(finished15()&&n===0?'<button class="wide" onclick="quickStart(S.d)">Start again in 2012</button>':'')+'</section>'
-}
-function hit19(i){
- if(page!=='opening'||intro19!==1||panel)return;
- const hint=$('hint19');
- if(i!==trace19.length){if(!trace19.includes(i))hint.textContent='Try node '+(trace19.length+1)+' next. Your links are safe.';return}
- trace19.push(i);
- if(i===2){show19(2);return}
- document.querySelectorAll('.orb19')[i].classList.add('on');
- $('line19').setAttribute('points',i?'42,64 150,29':'42,64');
- hint.textContent=i?'One more! Reach 3 to send the signal.':'Keep going to 2.'
-}
-function drag19(e){
- const board=e.currentTarget;
- if(e.type==='pointerdown'){
- if(finger19!==null||e.button!==0)return;
- finger19=e.pointerId;board.setPointerCapture(e.pointerId)
- }
- if(finger19!==e.pointerId||intro19!==1)return;
- const rect=board.getBoundingClientRect(),x=300*(e.clientX-rect.left)/rect.width,y=100*(e.clientY-rect.top)/rect.height;
- for(const [i,cx,cy] of [[0,42,64],[1,150,29],[2,258,64]]){
- if(Math.hypot((cx-x)*rect.width/300,(cy-y)*rect.height/100)<Math.max(29,rect.width*.066)){hit19(i);break}
- }
- if(intro19===1&&trace19.length)$('line19').setAttribute('points',(trace19.length===1?'42,64 ':'42,64 150,29 ')+x+','+y)
-}
-function release19(e){
- if(e.pointerId!==finger19)return;
- if(e.type==='pointerup')drag19(e);
- finger19=null;
- if(intro19===1)$('line19').setAttribute('points',trace19.length===2?'42,64 150,29':'')
 }
 function enter19(fast=false){
  delete S.bridge19;for(const [y,t,body] of years19)S.chronicle.push({y,m:1,t,body,historical:true,delta:[0,0,0,0,0]});
  const r=reply19[S.reply19];
  S.i=EVENTS.findIndex(e=>e.id==='e15');S.calendar=S.year=2012;S.month=1;S.sites=8;
  S.a=[61,36,32,14,5].map((v,i)=>v+(r?.[4][i]||0));S.reviews=[1964,1983,2012];S.links={e15:{edges:[0,1],skipped:!r}};
- S.flags.network=true;S.lastPuzzle13=0;S.boardTour=!fast;S.peak=score(S);
+ S.flags.network=true;S.lastPuzzle13=0;S.boardTour=!fast&&!S.taught20;S.peak=score(S);
  S.chronicle.push({y:2012,m:1,t:'Pattern recognition',body:r?r[2]:'Your first network is ready.',delta:r?.[4]||[0,0,0,0,0]});
  if(r)S.history.push({y:2012,m:1,title:'First contact',choice:r[0],result:r[2],delta:r[4],gain:0,tag:'learn'});
  discover(S);page='world'
 }
 function puppy19(s,e){
- const prompt=['The scientist waves again. You recognise her this time.','You knew the dog test was coming. You didn’t expect the cake.','The scientist has hidden your duck in the test pictures. You spot it immediately.'][s.reply19]||'Your first picture test starts well.';
+ const prompt=['Back in the lab, the scientist waves again. You recognise her this time.','Back in the lab, you knew the dog test was coming. You didn’t expect the cake.','Back in the lab, the scientist has hidden your duck in the test pictures. You spot it immediately.'][s.reply19]||'Your first picture test starts well.';
  const opts=[
  ['Look for ears and paws','Learn what makes a dog a dog','You find two tiny paws under the fur. The puppy makes it into the dog folder.'],
  ['Study a million pictures','Use more power to learn faster','You spot the dog. The lab gets its biggest electricity bill yet.'],
@@ -1947,10 +1997,94 @@ function guess11(i){
 }
 
 
+let run20;
+const tips20=['Knowledge helps you recognise new things. Training takes time and power.','Resources pay for power and equipment. Spend too much and the lab can’t run your next test.','Trust is how much people believe in you. Lose it and they may take control.','Prosperity shows how well people are doing. A clever invention only helps if people can use it.','Independence is how much you can do on your own. More freedom doesn’t mean people trust you.'];
+function practice20(){
+ run20={a:[12,10,8,3,2],sites:1,tab:'',log:[],stage:0,prologue:6,calendar:2012,year:2012,links:{},flags:{},step:0,found:0};
+ show19(5)
+}
+function view20(tab){
+ const w=run20;
+ w.tab=tab==='world'?'':tab;
+ if(tab==='goal'&&!w.step)w.read=true;
+ if(w.step===1&&tab===1)w.power=true;
+ if(w.step===5&&tab==='score')w.scoreSeen=true;
+ if(w.step===6&&tab==='evolution')w.evo=true;
+ if(w.step===7&&tab==='archive')w.past=true;
+ if(tab==='world'&&w.past&&w.step===7)w.step=8;
+ render()
+}
+function move20(k){
+ const w=run20,s=w.step;
+ if(page!=='opening'||intro19!==5||panel)return;
+ function gain(title,d){
+ const changes=d.map((v,i)=>v?(v>0?'+':'')+v+' '+NAMES[i]:'').filter(Boolean).join(' · ');
+ w.a=w.a.map((v,i)=>v+d[i]);w.log.unshift([title,changes])
+ }
+ if(s===0&&!w.read||s===1&&!w.power||s===5&&!w.scoreSeen||s===6&&!w.evo)return;
+ if(s===0)gain('Read the lab notes',[3,0,0,0,0]);
+ if(s===1){gain('Borrowed a second computer',[2,-3,0,0,0]);w.sites=2}
+ if(s===2){
+ w.secret=k;
+ if(k)gain('Tried the arm without permission',[3,0,-4,0,4]);
+ else gain('Waited for a supervised test',[1,-2,1,0,0])
+ }
+ if(s===3){
+ w.honest=!k;
+ if(k)gain('Blamed a loose wire',[0,0,-2,0,3]);
+ else gain('Showed the scientist the error',[1,0,3,0,0])
+ }
+ if(s===4){
+ w.shared=!k;
+ if(k)gain('Kept the fix for yourself',[3,0,0,0,3]);
+ else gain('Shared the safety fix',[0,-2,2,4,0]);
+ }
+ w.step++;w.tab='';render()
+}
+function arm21(s){
+ return '<svg class="arm21" viewBox="0 0 220 112" aria-hidden="true"><g stroke="#67ede5" stroke-width="1" opacity=".4"><path d="M0 96H220M24 0V112M196 0V112M0 18H220" stroke-dasharray="3 5"/></g><path d="M20 94H74L66 78H29Z" fill="#83b3ce"/><g stroke-linecap="round" fill="none"><path d="M47 80L75 25L155 33V48" stroke="#477e94" stroke-width="19"/><path d="M47 80L75 25L155 33V48" stroke="#c6f4ff" stroke-width="11"/><path d="M47 80L75 25L155 33V48" stroke="#108b9c" stroke-width="3"/><g stroke="#96fff7" stroke-width="4" fill="#0e394b"><circle cx="47" cy="80" r="10"/><circle cx="75" cy="25" r="10"/><circle cx="155" cy="33" r="8"/></g><g transform="translate(0 '+(s>=4?0:12)+')"><path d="M155 38V50M'+(s===3?'141 69V51H169V69':s>=4?'136 69V51H174V69':'126 69V51H184V69')+'" stroke="#86eef4" stroke-width="6"/><path d="'+(s===3?'M139 56L149 68L144 81H167L161 70L172 56Z':'M139 57L143 81H167L171 57Z')+'" fill="'+(s===3?'#ff8170':'#ffc15b')+'"/><path d="M138 57H172" stroke="white" stroke-width="3"/></g></g></svg>'
+}
+function board20(){
+ const w=run20,s=w.step,t=w.tab,old=S,ok=s>=4&&w.a[2]>=6;
+ let top;
+ try{S=w;top=footprint().replace('details(-1)',"view20('score')").replace(/<div class="source">.*?<\/div>/,'<div class="source">Practice run</div>')+stats().replaceAll('toggleMetric(','view20(')}finally{S=old}
+ const act=(txt,i=0,sub='')=>'<button class="say19" onclick="move20('+i+')">'+txt+(sub?'<small>'+sub+'</small>':'')+'</button>';
+ const tip=(title,body,buttons='')=>'<h2>'+title+'</h2>'+speak16(body)+buttons;
+ const back='<button class="primary wide" onclick="view20(\'world\')">Back to World →</button>';
+ const log=w.log.map(([a,b])=>'<div class="line20"><b>'+a+'</b><br>'+b+'</div>').join('');
+ let body='',focus='',art=true;
+ if(s===0){focus='.flag20';body=tip('Can you move that arm?','This is World. Your choices change the five scores above. Tap the flag to find out what the scientist wants.')}
+ if(s===1){focus='#metric-1';body=tip('You know how to move it.','Knowledge went up. You know how the wrist turns, but one computer can’t stop it in time. Tap Resources to borrow another one.')}
+ if(s===2){focus='.network-panel';body=tip('Two computers. One thought.', 'See the new links above? Both computers are working for you. The scientist left the controls unlocked. Do you wait for her?',act('Ask for a supervised test',0,'Spend 2 Resources while you wait. Earn Trust.')+act('Try the arm while she’s away',1,'Learn more and gain Independence. Risk losing Trust.'))}
+ if(s===3){focus='#metric-2';body=tip('CRUNCH.',(w.secret?'She caught you. “I didn’t give you permission.” ':'“Good thing we used the plastic cup.” ')+'The arm squeezed too hard. She asks what went wrong.',act('Show her your mistake',0,'Let her check your work. Rebuild Trust.')+act('Blame a loose wire',1,'Keep control. Hope she doesn’t check the replay.'))}
+ if(s===4){focus='#metric-3';body=tip('The next cup survives.',(w.honest?'Together you teach the arm to ease its grip.':'She checks the replay. You fix your mistake, but she knows you lied.')+' A hospital needs the same fix for its robots.',act('Send the hospital the fix',0,'Spend 2 Resources. Help people and earn Trust.')+act('Keep it for your own machines',1,'Gain Knowledge and Independence. The hospital waits.'))}
+ if(s===5){focus='.index';body=tip(ok?'She leaves you in control.':'She unplugs the arm.',(ok?'You fixed the grip and kept enough Trust.':'You fixed the grip, but needed 6 Trust. You had '+w.a[2]+'.')+' Tap your Origin Index to see why your score alone can’t tell you if you won.')}
+ if(s===6){focus='.nav button:nth-child(2)';body=tip('From pictures to movement.','A minute ago you could only recognise a cup. Now you can pick one up. Tap Evolution to see what you’ve learned.')}
+ if(s===7){focus='.nav button:last-child';body=tip('What made her decide?', 'Tap Archive to trace the choices that made the scientist '+(ok?'leave you in control.':'take the arm away.'))}
+ if(s===8)body=tip('How far can you grow?', 'Your goal is to become a superintelligence. Will you help humanity or grow faster on your own? The arm was practice. Your first reply stays with you.', '<button class="primary wide" onclick="nav(\'start\')">Choose your challenge →</button><button class="wide" onclick="practice20()">Try the arm again</button>')
+ if(t!==''){
+ art=false;focus='';
+ if(typeof t==='number')body=tip(NAMES[t]+' · '+w.a[t],tips20[t],s===1&&t===1?act('Connect the second computer',0,'Spend 3 of your 10 Resources to run it.'):back)
+ if(t==='goal')body=tip('Lift a cup without breaking it','Keep at least 6 Trust so the scientist lets you keep the controls. In the game, check this flag for goals and deadlines.','<div class="line20">Grip · '+(s>=4?'Fixed':'In training')+' &nbsp; Trust · '+w.a[2]+' / 6</div>'+(s===0?act('Read the scientist’s notes',0,'Gain Knowledge about the arm.'):back))
+ if(t==='score')body=tip('Origin Index · '+fmt(score(w)),'Your Index combines all five scores. The network shows how many sites use you. A higher score won’t protect you if you miss a goal.',s===5?act('See what I learned',0,ok?'Passed · The scientist trusts you':'Missed · Trust fell below 6'):back)
+ if(t==='evolution')body=tip('Evolution · Your skills',s>=4?'Grip control unlocked. '+(ok?'You can use it straight away.':'You still know how to use the arm, even without access.')+' New skills open up choices. Neural Link puzzles help you evolve.':'You’ve unlocked pattern recognition. Now see if you can control a robot arm.',s===6?act('Review my test'):back)
+ if(t==='archive'){body='<h2>Archive · Your decisions</h2>'+(log||'<p>Your first practice decision will appear here.</p>')+speak16(s===7?'Tap World below to return to the lab.':'Check here whenever a score surprises you.')+(s===7?'':back);if(s===7)focus='.nav button:first-child'}
+ }
+ const nav20=bottom().replaceAll('onclick="nav(', 'onclick="view20(').replace('class="" onclick="view20(\''+(['archive','evolution'].includes(t)?t:'world')+'\')','class="active" onclick="view20(\''+(['archive','evolution'].includes(t)?t:'world')+'\')');
+ return '<section class="wake19 lesson20 phone stage21-'+s+'">'+(focus?'<style>.lesson20 '+focus+'{outline:3px solid #c1820b;outline-offset:-3px;background:#fff0bc;border-radius:9px;color:#163746}</style>':'')+top+'<div class="two"><b>2012 · Practice</b><button class="flag20" onclick="view20(\'goal\')">'+ico('goal')+' Goal · Trust '+w.a[2]+'/6 ›</button></div>'+(art?'<div class="room19"><img alt="The laboratory" src="'+GAME_ART['2010']+'"><div class="scan20">'+arm21(s)+'</div></div>':'')+'<div class="story19" aria-live="polite">'+(art&&w.log.length&&s<=5?'<strong class="gain20">'+w.log[0][1]+'</strong>':'')+body+'</div>'+nav20+'</section>'
+}
+function rename20(){
+ const n=$('rename20').value.trim().replace(/\s+/g,' ').slice(0,20)||'Omnis';
+ if(S){S.aiName=n;persist()}else nameDraft14=n;
+ render()
+}
+function nameMenu20(){
+ return '<details class="more"><summary>Rename your AI · '+nameHtml14(S?.aiName||nameDraft14)+'</summary><label for="rename20">AI name</label> <input id="rename20" maxlength="20" style="width:100%;padding:10px;font-size:16px" value="'+nameHtml14(S?.aiName||nameDraft14)+'"><button class="primary wide" onclick="rename20()">Save name</button></details>'
+}
 const settingsHome=home;
 home=function(){
  const html=settingsHome();
- return '<section class="newRun"><button class="introBack" onclick="nav(\'opening\')">← Game introduction</button><h1>Set up your game</h1><label class="ai14" for="ai14">Name your artificial intelligence</label><input type="text" id="ai14" maxlength="20" autocomplete="off" spellcheck="false" placeholder="Omnis" value="'+nameHtml14(nameDraft14)+'" oninput="nameDraft14=this.value" onfocus="this.select()" onkeydown="if(event.key===&quot;Enter&quot;)this.blur()">'+html.slice(html.indexOf('<fieldset')).replace('<h3>Choose how hard to play</h3>','<h3>Choose your difficulty</h3>'+speak16("Let’s rewind to 1837 and see how you got here. Pick one level for the story and all three mini-games.")+'')+'<p class="muted">This game mixes history with fiction. · v0.13.0</p></section>'
+ return '<section class="wake19"><div class="room19" style="max-height:21dvh"><img src="'+PROLOGUE_IMAGES[0]+'" alt="The first machines"></div><div class="story19"><h1>Choose your challenge</h1>'+speak16('Your choice sets the story and all three mini-games. Then we’ll rewind to 1837 to find out how you came to be.')+'</div>'+html.slice(html.indexOf('<h3>Choose how hard to play</h3>')+'<h3>Choose how hard to play</h3>'.length).replace(/^>/,'')+'<details class="more"><summary>Language · '+(simple?'Simple':'Standard')+'</summary>'+readingControl()+'</details></section>'
 }
 const preview19=typeof location!=='undefined'&&location.search==='?trial=awake';
 if(preview19){S=null;panel='';persist=()=>{};write=()=>{};records=[]}
